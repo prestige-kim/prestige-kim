@@ -1,59 +1,32 @@
-# 🧑🏻‍💻 김명성 | Myeongseong Kim
+<a href="https://prestige-kim.github.io/"><img src="./assets/myeongseong-kim.png" width="100%" alt="Myeongseong Kim · AI Developer · 포트폴리오 열기"></a>
 
-### AI Developer · Machine Learning · Problem Solving
+## 김명성 · Myeongseong Kim
 
-> Turning AI ideas into practical software solutions.
+내일 식당에 손님이 몇 명이나 올까요? 카메라에 보이는 옷을 사진에서 찾을 수 있을까요?<br>
+이런 질문에서 출발해 머신러닝 모델과 컴퓨터 비전 도구, 매일 쓰는 Mac 앱을 만듭니다.
 
----
+[**포트폴리오 ↗**](https://prestige-kim.github.io/)　 [English](https://prestige-kim.github.io/?lang=en)　 [연구 노트](https://prestige-kim.github.io/#research)　 [블로그](https://drum-computer.tistory.com/)　 [LinkedIn](https://www.linkedin.com/in/myeongseong-kim-b87038402)　 [Email](mailto:proudchris@icloud.com)
 
-## 🎓 Highlights
+### Selected work
 
-- 🥈 Google AI Agent Challenge 2026 **우수상 수상**
-- 🏅 Solved.ac **Gold V**
-- 💻 T-LAB (Technology Startup Advanced Lab)
-- 🎓 **Big Data MicroDegree** · Beginner Level · Handong Global University *(2026.08.21)*
-- 🎓 Handong Global University · AI Computer Engineering
+| 프로젝트 | 무엇을 만들었나요? |
+| --- | --- |
+| [**SPOTLINE**](https://github.com/prestige-kim/SPOTLINE_statistical_analysis_model) | 영업 마감 시점의 기록과 날씨 예보로 다음 날 방문객 수를 예측하는 회귀 모델 |
+| [**Shirt Finder**](https://github.com/prestige-kim/CV_Term_Project) | 영상 속 상의를 추적해 상품 사진과 비교하는 컴퓨터 비전 도구 |
+| [**DoIt**](https://prestige-kim.github.io/DoIt/) | 맥의 노치에서 할 일과 LMS 과제 마감일을 확인하는 앱 |
+| [**claude-mods**](https://github.com/prestige-kim/claude-mods) | Claude Code의 작업 상태와 사용량을 픽셀 연구실로 보여주는 테마와 모니터 |
 
-## 💼 Experience
+### GitHub activity
 
-- Data Search Intern · **Impactive-AI**
-  - 2026.06.29 ~ 2026.08.28
+<a href="https://prestige-kim.github.io/#archive"><img src="https://prestige-kim.github.io/profile-card.svg" width="100%" alt="최근 12개월의 일별 GitHub 기여 기록, 공개 저장소 수와 최신 정식 릴리스. 상세 아카이브 열기"></a>
 
-<!--
-## 🏅 Google AI Agent Challenge 2026
+### Journey
 
-### Award Certificate
+- **Impactive-AI** · Data Search 인턴 · 2026.06.29 – 08.28
+- **Google AI Agent Challenge 2026** · SPOTLINE 우수상
+- **한동대학교** · AI 컴퓨터공학 · T-LAB 학부 연구생
+- **빅데이터 마이크로디그리** · 초급 과정 이수 · 2026.08.21
+- **경북 스타트업 AI 콘텐츠 마케팅 해커톤** · 프로젝트 과정 수료 · 2026.10.17
+- **Solved.ac** · Gold V 달성
 
-<p align="center">
-  <img src="./assets/google-ai-agent-challenge-certificate.png" width="450">
-</p>
-
-<p align="center">
-Google Cloud AI Agent Challenge 2026 우수상 수상
-</p>
-
----
--->
-
-<!--
-## 🏅 Problem Solving
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=966fdc)](https://solved.ac/profile/966fdc)
-
----
--->
-
-## 🚀 Activities
-
-- **2026 경북 스타트업 AI 콘텐츠 마케팅 해커톤**
-  - AI 콘텐츠 기획·제작 및 마케팅 프로젝트 과정 수료 · 2026.10.17
-
-## 📫 Contact
-
-- 📧 Email : proudchris@icloud.com
-- 📝 Blog : https://drum-computer.tistory.com/
-- 💼 LinkedIn : https://www.linkedin.com/in/myeongseong-kim-b87038402
-
----
-
-![Profile Views](https://komarev.com/ghpvc/?username=prestige-kim&style=flat-square)
+[프로젝트 시연과 구현 과정 보기 →](https://prestige-kim.github.io/#work)
